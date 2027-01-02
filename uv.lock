@@ -25,15 +25,15 @@ wheels = [
 
 [[package]]
 name = "aws-lambda-powertools"
-version = "3.42.1"
+version = "3.42.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "jmespath" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/1e/3d/a8f48477d7a5cda6249fc407c732acd5b28efe1b5bb3578f902f6f293cbf/aws_lambda_powertools-3.42.1.tar.gz", hash = "sha256:b277b47738af3da87de44de67c6ad63061f123b2d1235bf93a1afa6ac530337a", size = 850892, upload-time = "2026-12-16T13:41:07.765Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/48/9a/5cd3a0c28f88c6dea8599f827911a6cdd60bae1b9d56a2562cd2b99be7cf/aws_lambda_powertools-3.42.2.tar.gz", hash = "sha256:2594d79e9dfc343cf993b1ae65f60bc5491790d4121a20a9bc0cba9e036cb22c", size = 854542, upload-time = "2026-12-23T09:25:45.272Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/20/c0/7fa2adbd7cfda11cb2f53b3492f38c240291f165fba2772e5a27b7f9f385/aws_lambda_powertools-3.42.1-py3-none-any.whl", hash = "sha256:a6c625329d8e3cc01b83b2971e04c043ccbe5db8b687917283836229cc313c12", size = 1028858, upload-time = "2026-12-16T13:41:05.982Z" },
+    { url = "https://files.pythonhosted.org/packages/c0/37/6cc199f7d7a3de6e768ac867b47b999632160434b964c7cb646ad6a7de08/aws_lambda_powertools-3.42.2-py3-none-any.whl", hash = "sha256:11cca1f954ca502fea57aaeaed6121139daa95207529693b2f9a42c04fba4a01", size = 1032780, upload-time = "2026-12-23T09:25:43.063Z" },
 ]
 
 [package.optional-dependencies]
@@ -235,20 +235,20 @@ wheels = [
 
 [[package]]
 name = "httpcore2"
-version = "2.18.1"
+version = "2.18.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "h11" },
     { name = "truststore" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/5b/0a/1876043c01e3b70e99f7191e7ee27d7814ce78c53bbd45192fe49b4b1f1d/httpcore2-2.18.1.tar.gz", hash = "sha256:102fedc5041ea203b7776445c5a3a41566d8225b030a4bb33cd9c7486645cd5e", size = 72736, upload-time = "2026-12-07T12:51:55.224Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ee/c4/98a56d2345696b70ce89f794e630dffbeb5629e2aa0387f6ee8974c52f0b/httpcore2-2.18.4.tar.gz", hash = "sha256:f8f285fb4c43aa6225502cedc15e12f0f92f1e1db336299f0e2992df9a925458", size = 73991, upload-time = "2026-12-28T18:10:07.439Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/3a/99/f09b0debe5548a1c72bda118309d664b281d463670d7afc54094e21784ab/httpcore2-2.18.1-py3-none-any.whl", hash = "sha256:7efa2a2bb6ee1c499859276252e65083b7ac434f9781a96c9a6d7178b9eec252", size = 87299, upload-time = "2026-12-07T12:51:52.188Z" },
+    { url = "https://files.pythonhosted.org/packages/86/b8/0cc4999437049af13d0e41c74d4ba1e5aa43bae7ae8f3cc0897b9bdd21fa/httpcore2-2.18.4-py3-none-any.whl", hash = "sha256:e9f94085143ae194800c2bc0278a4be9e313cab3924ee456471f3fd05145cc4e", size = 88157, upload-time = "2026-12-28T18:10:04.657Z" },
 ]
 
 [[package]]
 name = "httpx2"
-version = "2.18.1"
+version = "2.18.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "anyio", marker = "sys_platform != 'emscripten'" },
@@ -257,9 +257,9 @@ dependencies = [
     { name = "idna" },
     { name = "truststore", marker = "sys_platform != 'emscripten'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/07/34/15ac43ec1628a2528169ae86189ebdfa59bf7987e75fe3060a858f3c0902/httpx2-2.18.1.tar.gz", hash = "sha256:f88c9d269efd0b6ee4a8e646a58d2729e91deca8573c99b735de5c9623cb58d6", size = 106142, upload-time = "2026-12-07T12:51:56.39Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/11/98/fa05686ed01cbdae6f85d6bc92448f8c432821096a525763716713825c5a/httpx2-2.18.4.tar.gz", hash = "sha256:7004a5b106745b48a99065df79d62b7718a5ae8808e50ed2dfc11b0609972e19", size = 108431, upload-time = "2026-12-28T18:10:08.493Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ec/bc/be583006efe6a5bd50d64d3bbbea90d2bd42a5541868eda4d13359e17d18/httpx2-2.18.1-py3-none-any.whl", hash = "sha256:72412b3d2491b60287ed0d261b197e3b1b884212a2054925cc486a8f3d878372", size = 99428, upload-time = "2026-12-07T12:51:53.786Z" },
+    { url = "https://files.pythonhosted.org/packages/10/41/186d361f3384ed64a0c7c915e0568ecfbe98e63d6494f62a912b4038f572/httpx2-2.18.4-py3-none-any.whl", hash = "sha256:4927c24567c854a0dc8b36fdfad0c112145d201b6471da55e033bb12a1a7f689", size = 100778, upload-time = "2026-12-28T18:10:06.004Z" },
 ]
 
 [[package]]
